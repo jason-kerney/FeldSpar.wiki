@@ -1,6 +1,6 @@
 # How to use FeldSpar
 
-## Adding Feldspar to your Project
+## [[Adding Feldspar to your Project|Adding-Feldspar-to-your-Project]]
 
 ## Coding a basic test
 
