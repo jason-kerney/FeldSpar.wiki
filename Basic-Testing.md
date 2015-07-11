@@ -59,3 +59,11 @@ let ``A test with multiple checks to determine a good result`` =
 
 ***
 
+You can quickly ignore a test by using ``ITest`` instead of ``Test``.
+> **An ignored test is a FAILED test. As such this causes a failure with type of ``Ignored``**
+
+```fsharp
+(*This is how you quickly ignore a test*)
+let ``This test is not ready yet and therefore is ignored`` =
+    ITest(fun env -> Success)
+```
