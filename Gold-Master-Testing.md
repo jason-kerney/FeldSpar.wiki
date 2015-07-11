@@ -52,6 +52,8 @@ Gold Master tests make use of the ``env`` or ``environment`` parameter which all
 
 ### Start
 ```fsharp
+open FeldSpar.Framework
+open FeldSpar.Framework.Verification
 open FeldSpar.Framework.Verification.ApprovalsSupport
 open ApprovalTests
 ```
