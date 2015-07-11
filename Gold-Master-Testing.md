@@ -20,6 +20,7 @@ Before you can see your results you will need a bit of config code. This code ca
 
 ```fsharp
 open FeldSpar.Framework
+open ApprovalTests.Reporters
 ```
 
 ### Code
@@ -49,6 +50,13 @@ The verification of Gold Master tests all start with ``check`` and then against 
 
 Gold Master tests make use of the ``env`` or ``environment`` parameter which allows you to change some of the settings for your tests.
 
+### Start
+```fsharp
+open FeldSpar.Framework.Verification.ApprovalsSupport
+open ApprovalTests
+```
+
+### Code
 ```fsharp
 type Color = | White | Brown | Black | TooCool
 type TestingType =
