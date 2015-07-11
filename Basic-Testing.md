@@ -19,6 +19,6 @@ let ``Adding 6 and 4 equals 10`` =
             let x = 6
             let y = 4
 
-            (x + y) expectsToBe 10
+            (x + y) |> expectsToBe 10
         ))
 ```
