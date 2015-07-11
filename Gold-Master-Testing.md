@@ -16,6 +16,13 @@ Reporters are types that are used to display why a test has failed to the human.
 
 Before you can see your results you will need a bit of config code. This code can be located any-where in your project. The ``findFirstReporter`` function finds the first reporter checks to see if a reporter of the specified type will run on the current system. If so it returns that reporter. If not it checks the next. If all fail, it then returns a reporter which echoes the Gold Standard's file name to the Console. All reporters listed in the return value ``Reporters`` are used.
 
+### Start
+
+```fsharp
+open FeldSpar.Framework
+```
+
+### Code
 ```fsharp
 let ``Setup Global Reports`` = 
     Config(fun () -> 
