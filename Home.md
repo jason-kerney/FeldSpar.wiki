@@ -2,7 +2,7 @@
 
 ## [[Adding Feldspar to your Project|Adding-Feldspar-to-your-Project]]
 
-## Coding a basic test
+## [[Coding Basic Test|Basic-Testing]]
 
 ## Coding a Gold Standard Based test
 
