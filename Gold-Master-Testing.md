@@ -35,3 +35,47 @@ let ``Setup Global Reports`` =
     })
 
 ```
+
+## Writing Tests
+
+The verification of Gold Master tests all start with ``check`` and then against some kind of standard. The two most common are ``checkAgainstStringStandard``, ``checkAllAgainstStandard``, and ``checkAgainstStandardObjectAsString``
+
+Gold Master tests make use of the ``env`` or ``environment`` parameter which allows you to change some of the settings for your tests.
+
+```fsharp
+type Color = | White | Brown | Black | TooCool
+type TestingType =
+    {
+        Name : string;
+        Age:int;
+        Dojo:string * Color
+    }
+
+let ``A test to check verification`` = 
+    Test((fun env ->
+            let itemUnderTest = 
+                sprintf "%A%s"
+                    ({
+                        Name = "Steven";
+                        Age = 38;
+                        Dojo = ("Too Cool For School", TooCool)
+                    }) "\n"
+
+                itemUnderTest |> checkAgainstStringStandard env
+        ))
+
+let ``This is a Combinatory Gold Standard Testing`` =
+    Test(fun env ->
+        let names = ["Tom"; "Jane"; "Tarzan"; "Stephanie"]
+        let amounts = [11; 2; 5;]
+        let items = ["pears";"earrings";"cups"]
+
+        let createSentance item amount name = sprintf "%s has %d %s" name amount item
+
+        createSentance
+            |> calledWithEachOfThese items
+            |> andAlsoEachOfThese amounts
+            |> andAlsoEachOfThese names
+            |> checkAllAgainstStandard env
+    )
+```
