@@ -22,3 +22,40 @@ let ``Adding 6 and 4 equals 10`` =
             (x + y) |> expectsToBe 10
         ))
 ```
+
+***
+
+You can use ``withFailComment`` to add additional comment to the result. It has the signature ``String -> TestResult -> TestResult`` :
+
+```fsharp
+let ``Adding 6 and 4 equals 10`` = 
+    Test((fun _ ->
+            let x = 6
+            let y = 4
+
+            (x + y) |> expectsToBe 10 |> withFailComment "6 + 4 did not equal 10"
+```
+
+***
+
+You can do multiple checks by using a ``verify`` block. The verify stops execution at the first failure.
+
+```fsharp
+let ``A test with multiple checks to determine a good result`` =
+    Test((fun _ ->
+            let x = 6
+            let y = 4
+            let z = x + y
+            
+            verify
+                {
+                    let! goodX = x expectsToBe 6 |> withFailComment "x was wrong"
+                    let! goodY = y expectsToBe 4 |> withFailComment "y was wrong"
+                    let! goodZ = z expectsToBe 10 |> withFailComment "z was wrong"
+                    return Success
+                }
+        ))
+```
+
+***
+
