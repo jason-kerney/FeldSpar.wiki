@@ -1,4 +1,4 @@
-## There are a lot of Nuget Packages
+## There are a Couple of Nuget Packages
 
 FeldSpar is designed so that you can use it a lot of different ways. As such there are a number of packages.
 
