@@ -7,5 +7,5 @@
 * [[Coding Theory Based Tests|Theory-Tests]]
 
 ### Running your tests
-* [[Running tests using the Command Line|Using-The-Command-Line-to-Run-Tests]]
-* Running tests using the UI (Coming Soon)
+* [[Running tests while developing|Default-Run]]
+* [[Running tests using the Command Line CI Tool|Using-The-Command-Line-to-Run-Tests]]
