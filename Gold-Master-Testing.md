@@ -69,7 +69,7 @@ type TestingType =
     }
 
 let ``A test to check verification`` = 
-    Test((fun env ->
+    Test(fun env ->
             let itemUnderTest = 
                 sprintf "%A%s"
                     ({
@@ -79,7 +79,7 @@ let ``A test to check verification`` =
                     }) "\n"
 
                 itemUnderTest |> checkAgainstStringStandard env
-        ))
+        )
 
 let ``This is a Combinatory Gold Standard Testing`` =
     Test(fun env ->
