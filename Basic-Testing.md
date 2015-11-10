@@ -50,9 +50,9 @@ let ``A test with multiple checks to determine a good result`` =
             
             verify
                 {
-                    let! goodX = x expectsToBe 6 |> withFailComment "x was wrong"
-                    let! goodY = y expectsToBe 4 |> withFailComment "y was wrong"
-                    let! goodZ = z expectsToBe 10 |> withFailComment "z was wrong"
+                    let! goodX = x |> expectsToBe 6 |> withFailComment "x was wrong"
+                    let! goodY = y |> expectsToBe 4 |> withFailComment "y was wrong"
+                    let! goodZ = z |> expectsToBe 10 |> withFailComment "z was wrong"
                     return Success
                 }
         )
