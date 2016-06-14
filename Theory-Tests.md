@@ -51,7 +51,7 @@ let ``Division Theory`` =
                         let v1 = n ** 2.0
                         let result = v1 / n
 
-                        result |> expectsToBe n "(%f <> %f)"
+                        result |> expectsToBe n |> withFailComment "(%f <> %f)"
         )
     }
       
