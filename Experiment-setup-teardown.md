@@ -42,4 +42,44 @@ module NewStuff =
 
                 Success
             )
+
+
+module MultipleTestNewStuff =
+    open NewFeature
+
+    let someThingToExecuteFirst = 
+        (fun env ->
+            // Here you can change the environment
+            // Give item you are working on
+            // fail the test before it starts.
+
+            env, Random(42), Success
+        )
+
+    let someThingToExecuteAfter = 
+        (fun env _testResult (fromBeforeTheTest : Random) ->
+            // Here you can do any clean up that is necessary
+            // Adjust for failures
+            // And fail the test if the cleanup fails.
+
+            printfn "%A" (fromBeforeTheTest.Next ())
+            Success
+        )
+
+    let ``First test that uses a pre setup random`` =
+        beforeTheTest someThingToExecuteFirst
+        |> theTest
+            (fun environmentFromBeforeTheTest fromBeforeTheTest ->
+                fromBeforeTheTest.Next () |> expectsToBe 1434747710
+            )
+        |> afterTheTest someThingToExecuteAfter
+
+    let ``The before is isolated`` = 
+        beforeTheTest someThingToExecuteFirst
+        |> theTest
+            (fun environmentFromBeforeTheTest fromBeforeTheTest ->
+                fromBeforeTheTest.Next () |> expectsToBe 1434747710
+            )
+        |> afterTheTest someThingToExecuteAfter
+
 ```
