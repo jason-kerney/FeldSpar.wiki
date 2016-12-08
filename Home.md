@@ -13,4 +13,5 @@
 
 
 ### Feature Road map
+* Updated reporting of theory tests. (_awaiting new release_)
 * [[Under review|Under-review]]
