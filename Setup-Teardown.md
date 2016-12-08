@@ -1,4 +1,5 @@
-namespace Experimental
+```fsharp
+namespace Documentation
 open FeldSpar.Framework
 open FeldSpar.Framework.Verification
 open System
@@ -108,3 +109,4 @@ module MultipleTestNewStuff =
                 )
             |> afterTheTest someThingToExecuteAfter
         )
+```
