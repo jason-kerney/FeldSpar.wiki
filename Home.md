@@ -5,6 +5,7 @@
 * [[Coding Basic Test|Basic-Testing]]
 * [[Coding Gold Standard Based Tests|Gold-Master-Testing]]
 * [[Coding Theory Based Tests|Theory-Tests]]
+* [[Coding with Setup an / or Teardown|Setup-Teardown]]
 
 ### Running your tests
 * [[Running tests while developing|Default-Run]]
