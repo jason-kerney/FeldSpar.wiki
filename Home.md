@@ -14,5 +14,5 @@
 * [[Setup and Teardown|Experiment-setup-teardown]]
 
 ### Feature Road map
-* [[Setup and Teardown|Experiment-setup-teardow]] (_in progress_)
+* [[Setup and Teardown|Experiment-setup-teardown]] (_in progress_)
 * [[Under review|Under-review]]
