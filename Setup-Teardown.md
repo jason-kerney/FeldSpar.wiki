@@ -1,3 +1,5 @@
+> **Note:** This feature is only available in versions 1.2.0.2 and above
+
 ```fsharp
 namespace Documentation
 open FeldSpar.Framework
