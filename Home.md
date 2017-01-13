@@ -6,6 +6,7 @@
 * [[Coding Gold Standard Based Tests|Gold-Master-Testing]]
 * [[Coding Theory Based Tests|Theory-Tests]]
 * [[Coding with Setup an / or Teardown|Setup-Teardown]]
+* [[Testing your F# Scripts|Script-Testing]] _version 1.2.0.3 or greater_
 
 ### Running your tests
 * [[Running tests while developing|Default-Run]]
