@@ -81,7 +81,7 @@ let testsStructure =
                     30
                     |> fizzBuzz
                     |> expectsToBe "FizzBuzz"
-                    |> withFailComment "15 did not convert correctly"
+                    |> withFailComment "30 did not convert correctly"
                 )
     ]
 
